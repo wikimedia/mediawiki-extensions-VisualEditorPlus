@@ -131,6 +131,7 @@ ext.visualEditorPlus.ui.tag.Definition.prototype.setValues = function ( inspecto
 	attrs = this.modifyDataBeforeSetToInspector( attrs, inspector );
 	inspector.value = {};
 	const inputs = inspector.inspectorForm.form.getInputs();
+	this.resetInputs( inspector, inputs );
 	for ( const inputName in inputs ) {
 		if ( inputName in attrs ) {
 			const paramDefinition = this.paramDefinitions[ inputName ] || null;
@@ -163,6 +164,70 @@ ext.visualEditorPlus.ui.tag.Definition.prototype.setValues = function ( inspecto
 				inspector.actions.setAbilities( {
 					done: inspector.inspectorForm.isValid ? inspector.inspectorForm.isValid() : true
 				} );
+			}
+		} );
+	}
+	this.syncMenuSelection( inputs );
+};
+
+/**
+ * The inspector, and with it its form, is created once and reused for every tag of this type.
+ * Inputs are only set for the attributes a tag has, so without a reset a newly inserted tag
+ * would show the values of the previously edited one. Remember the values of the fresh form
+ * and restore them before the attributes of the current tag are applied.
+ *
+ * @param {ve.ui.Inspector} inspector
+ * @param {Object} inputs Form inputs by name
+ */
+ext.visualEditorPlus.ui.tag.Definition.prototype.resetInputs = function ( inspector, inputs ) {
+	const copy = ( value ) => {
+		if ( Array.isArray( value ) ) {
+			return value.slice();
+		}
+		return $.isPlainObject( value ) ? $.extend( true, {}, value ) : value;
+	};
+	if ( !inspector.inputDefaults ) {
+		if ( $.isEmptyObject( inputs ) ) {
+			return;
+		}
+		inspector.inputDefaults = {};
+		for ( const inputName in inputs ) {
+			inspector.inputDefaults[ inputName ] = copy( inputs[ inputName ].getValue() );
+		}
+		return;
+	}
+	for ( const inputName in inputs ) {
+		if ( !( inputName in inspector.inputDefaults ) ) {
+			continue;
+		}
+		const input = inputs[ inputName ];
+		if ( input.categoryMultiselectWidget ) {
+			input.categoryMultiselectWidget.clearItems();
+		}
+		input.setValue( copy( inspector.inputDefaults[ inputName ] ) );
+	}
+};
+
+/**
+ * OO.ui.MenuTagMultiselectWidget#setValue removes the current tags with #clearItems, which,
+ * unlike #removeItems, does not unselect their menu items. The menu would then still mark
+ * values that are no longer in the field.
+ *
+ * @param {Object} inputs Form inputs by name
+ */
+ext.visualEditorPlus.ui.tag.Definition.prototype.syncMenuSelection = function ( inputs ) {
+	for ( const inputName in inputs ) {
+		const input = inputs[ inputName ];
+		if ( !( input instanceof OO.ui.MenuTagMultiselectWidget ) ) {
+			continue;
+		}
+		const value = input.getValue();
+		const menu = input.getMenu();
+		menu.getItems().forEach( ( item ) => {
+			if ( value.includes( item.getData() ) ) {
+				menu.selectItem( item );
+			} else {
+				menu.unselectItem( item );
 			}
 		} );
 	}
