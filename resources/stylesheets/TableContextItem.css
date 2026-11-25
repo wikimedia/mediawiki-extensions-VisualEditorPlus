@@ -21,6 +21,11 @@
 	margin-right: 0;
 }
 
+/* Hide the table context while a column/row menu is open, it would cover the menu's last entries */
+body:has( .ve-ui-tableLineContext-menu:not( .oo-ui-element-hidden ) ) .ve-ui-desktopContext {
+	visibility: hidden;
+}
+
 .ve-ui-desktopContext-menu:has( .ext-visualeditorplus-tableContextItem ) {
 	width: 100%;
 }
