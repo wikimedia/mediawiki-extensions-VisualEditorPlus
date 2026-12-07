@@ -17,6 +17,7 @@
 				"ext.visualEditorPlus",
 				"ext.visualEditorPlus.inlineTextInspector",
 				"ext.visualEditorPlus.table",
+				"ext.visualEditorPlus.mediaSize",
 				"ext.visualEditorPlus.linkInspector.init"
 			]
 		},
@@ -26,6 +27,17 @@
 			]
 		}
 	},
+	"config": {
+		"VisualEditorPlusImageSizes": {
+			"description": "Width in pixels for the S, M and L image size buttons in the media dialog",
+			"value": {
+				"S": 200,
+				"M": 400,
+				"L": 800
+			}
+		}
+	},
+	"config_prefix": "wg",
 	"MessagesDirs": {
 		"VisualEditorPlus": "i18n"
 	},
@@ -149,6 +161,52 @@
 			"dependencies": [
 				"ext.visualEditor.core",
 				"oojs-ui"
+			]
+		},
+		"ext.visualEditorPlus.mediaSize.icons": {
+			"class": "MediaWiki\\ResourceLoader\\ImageModule",
+			"selectorWithoutVariant": ".oo-ui-icon-{name}",
+			"selectorWithVariant": ".oo-ui-image-{variant}.oo-ui-icon-{name}",
+			"variants": {
+				"progressive": {
+					"color": "#36c"
+				}
+			},
+			"images": {
+				"visualEditorPlusImageSizeSmall": {
+					"file": "images/imageSizeSmall.svg",
+					"variants": [ "progressive" ]
+				},
+				"visualEditorPlusImageSizeMedium": {
+					"file": "images/imageSizeMedium.svg",
+					"variants": [ "progressive" ]
+				},
+				"visualEditorPlusImageSizeLarge": {
+					"file": "images/imageSizeLarge.svg",
+					"variants": [ "progressive" ]
+				}
+			}
+		},
+		"ext.visualEditorPlus.mediaSize": {
+			"packageFiles": [
+				"ext.visualEditorPlus.mediaSize.js",
+				{
+					"name": "config.json",
+					"config": {
+						"sizes": "VisualEditorPlusImageSizes"
+					}
+				}
+			],
+			"styles": [
+				"stylesheets/MediaContextItem.css"
+			],
+			"messages": [
+				"visualeditorplus-mediasize-label-original"
+			],
+			"dependencies": [
+				"oojs-ui",
+				"ext.visualEditorPlus.mediaSize.icons",
+				"ext.visualEditor.mwimage"
 			]
 		},
 		"ext.visualEditorPlus.styleInspector": {
