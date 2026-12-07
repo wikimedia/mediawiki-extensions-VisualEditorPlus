@@ -7,5 +7,6 @@
 	"visualeditorplus-table-contextitem-properties-label": "Tabelleneigenschaften",
 	"visualeditorplus-table-contextitem-additional-options-label": "Weitere Zelloptionen",
 	"visualeditorplus-table-cell-actions-dialog-title": "Zelloptionen",
-	"visualeditorplus-table-cell-actions-dialog-done-label": "Fertig"
+	"visualeditorplus-table-cell-actions-dialog-done-label": "Fertig",
+	"visualeditorplus-mediasize-label-original": "Original"
 }

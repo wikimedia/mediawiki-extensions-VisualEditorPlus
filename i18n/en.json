@@ -9,5 +9,6 @@
 	"visualeditorplus-table-cell-actions-dialog-title": "Cell options",
 	"visualeditorplus-table-cell-actions-dialog-done-label": "Done",
 	"visualeditorplus-ui-label-unwrap": "Remove (keep content)",
-	"visualeditorplus-ui-label-delete": "Remove"
+	"visualeditorplus-ui-label-delete": "Remove",
+	"visualeditorplus-mediasize-label-original": "Original"
 }
