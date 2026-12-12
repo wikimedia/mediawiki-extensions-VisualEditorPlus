@@ -12,5 +12,6 @@
 	"visualeditorplus-table-cell-actions-dialog-title": "셀 옵션",
 	"visualeditorplus-table-cell-actions-dialog-done-label": "완료",
 	"visualeditorplus-ui-label-unwrap": "제거 (내용은 유지)",
-	"visualeditorplus-ui-label-delete": "제거"
+	"visualeditorplus-ui-label-delete": "제거",
+	"visualeditorplus-mediasize-label-original": "원본"
 }
