@@ -11,5 +11,6 @@
 	"visualeditorplus-table-cell-actions-dialog-title": "Opcións de cela",
 	"visualeditorplus-table-cell-actions-dialog-done-label": "Feito",
 	"visualeditorplus-ui-label-unwrap": "Eliminar (manter o contido)",
-	"visualeditorplus-ui-label-delete": "Eliminar"
+	"visualeditorplus-ui-label-delete": "Eliminar",
+	"visualeditorplus-mediasize-label-original": "Orixinal"
 }
