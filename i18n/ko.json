@@ -12,5 +12,6 @@
 	"visualeditorplus-ui-label-delete": "제거",
 	"visualeditorplus-table-contextitemwidget-label-remove": "표 제거",
 	"visualeditorplus-table-contextitem-properties-label": "표 속성",
-	"visualeditorplus-table-contextitem-additional-options-label": "추가 셀 옵션"
+	"visualeditorplus-table-contextitem-additional-options-label": "추가 셀 옵션",
+	"visualeditorplus-mediasize-label-original": "원본"
 }

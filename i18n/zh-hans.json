@@ -12,5 +12,6 @@
 	"visualeditorplus-table-cell-actions-dialog-title": "单元格选项",
 	"visualeditorplus-table-cell-actions-dialog-done-label": "完成",
 	"visualeditorplus-ui-label-unwrap": "移除（保留内容）",
-	"visualeditorplus-ui-label-delete": "移除"
+	"visualeditorplus-ui-label-delete": "移除",
+	"visualeditorplus-mediasize-label-original": "原始"
 }
