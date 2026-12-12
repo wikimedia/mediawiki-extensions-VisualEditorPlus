@@ -1,8 +1,10 @@
 {
 	"@metadata": {
 		"authors": [
-			"Robby"
+			"Robby",
+			"Volvox"
 		]
 	},
-	"visualeditorplus-desc": "Setzt verschidde Funktionalitéiten fir de visuellen Editeur derbäi"
+	"visualeditorplus-desc": "Setzt verschidde Funktionalitéiten fir de visuellen Editeur derbäi",
+	"visualeditorplus-mediasize-label-original": "Original"
 }
