@@ -13,5 +13,6 @@
 	"visualeditorplus-table-contextitem-properties-label": "Właściwości tabeli",
 	"visualeditorplus-table-contextitem-additional-options-label": "Dodatkowe opcje komórki",
 	"visualeditorplus-table-cell-actions-dialog-title": "Opcji komórki",
-	"visualeditorplus-table-cell-actions-dialog-done-label": "Gotowe"
+	"visualeditorplus-table-cell-actions-dialog-done-label": "Gotowe",
+	"visualeditorplus-mediasize-label-original": "Oryginał"
 }
