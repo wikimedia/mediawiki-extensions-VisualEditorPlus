@@ -1,8 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Asteralee"
+			"Asteralee",
+			"GpieroMW"
 		]
 	},
-	"visualeditorplus-table-cell-actions-dialog-done-label": "Fatto"
+	"visualeditorplus-desc": "Aggiunge varie funzionalità all'editor visuale.",
+	"visualeditorplus-table-contextitemwidget-label-remove": "Rimuovere la tabella",
+	"visualeditorplus-table-contextitem-properties-label": "Proprietà della tabella",
+	"visualeditorplus-table-contextitem-additional-options-label": "Opzioni aggiuntive per le celle",
+	"visualeditorplus-table-cell-actions-dialog-title": "Opzioni cella",
+	"visualeditorplus-table-cell-actions-dialog-done-label": "Fatto",
+	"visualeditorplus-ui-label-unwrap": "Rimuovi (mantieni il contenuto)",
+	"visualeditorplus-ui-label-delete": "Rimuovi",
+	"visualeditorplus-mediasize-label-original": "Originale"
 }

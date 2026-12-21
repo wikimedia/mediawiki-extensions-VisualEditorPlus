@@ -1,10 +1,17 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"visualeditorplus-desc": "بصری ایڈیٹر وچ مختلف فعالیتاں شامل کریندا ہے",
+	"visualeditorplus-table-contextitemwidget-label-remove": "جدول ہٹاؤ",
+	"visualeditorplus-table-contextitem-properties-label": "جدول دیاں خاصیتاں",
+	"visualeditorplus-table-contextitem-additional-options-label": "سیل دے ودھیک اختیار",
+	"visualeditorplus-table-cell-actions-dialog-title": "سیل دے اختیار",
 	"visualeditorplus-table-cell-actions-dialog-done-label": "تھی ڳیا",
+	"visualeditorplus-ui-label-unwrap": "ہٹاؤ (مواد رکھو)",
 	"visualeditorplus-ui-label-delete": "ہٹاؤ",
 	"visualeditorplus-mediasize-label-original": "اصل"
 }
